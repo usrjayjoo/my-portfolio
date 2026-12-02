@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "personal-portfolio",
+    "title": "Personal Portfolio",
+    "role": "Personal project",
+    "summary": "This website. I built it to introduce myself while looking for an IT support internship or OJT.",
+    "image": "/images/icons/myself.jpg",
+    "imageAlt": "Portrait of Jay Clliford Pogoy",
+    "featured": true,
+    "tech": ["react", "javascript", "tailwindcss"]
+  },
+  {
+    "slug": "prism",
+    "title": "PRISM",
+    "type": "Academic Capstone · System Developer",
+    "summary": "Employee requisition and workflow system for Metro Ormoc Community Multi-Purpose Cooperative (OCCCI).",
+    "url": "https://prismrequisition.org",
+    "image": "/images/projects/prism.jpg",
+    "imageAlt": "PRISM welcome screen",
+    "featured": true,
+    "tech": []
+  }
+]

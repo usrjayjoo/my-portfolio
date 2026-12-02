@@ -1,0 +1,57 @@
+[
+  {
+    "title": "IT support",
+    "items": [
+      { "label": "User support", "slug": "support", "hex": "#1D9BF0" },
+      { "label": "Troubleshooting", "slug": "troubleshooting", "hex": "#0f766e" },
+      { "label": "Hardware", "slug": "hardware", "hex": "#b45309" },
+      { "label": "Software", "slug": "software", "hex": "#4f46e5" },
+      { "label": "Networking", "slug": "networking", "hex": "#0369a1" },
+      { "label": "System maintenance", "slug": "maintenance", "hex": "#374151" }
+    ]
+  },
+  {
+    "title": "This website",
+    "items": [
+      { "label": "HTML", "slug": "html5", "hex": "#f97316" },
+      { "label": "CSS", "slug": "css", "hex": "#1572B6" },
+      { "label": "JavaScript", "slug": "javascript", "hex": "#eab308" },
+      { "label": "React", "slug": "react", "hex": "#61DAFB" },
+      { "label": "Tailwind CSS", "slug": "tailwindcss", "hex": "#38bdf8" },
+      { "label": "Vite", "slug": "vite", "hex": "#a855f7" }
+    ]
+  },
+  {
+    "title": "PRISM",
+    "groups": [
+      {
+        "title": "Frontend",
+        "items": [
+          { "label": "HTML", "slug": "html5", "hex": "#f97316" },
+          { "label": "CSS", "slug": "css", "hex": "#1572B6" },
+          { "label": "JavaScript", "slug": "javascript", "hex": "#eab308" }
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          { "label": "PHP", "slug": "php", "hex": "#777BB4" }
+        ]
+      },
+      {
+        "title": "Database",
+        "items": [
+          { "label": "MySQL", "slug": "mysql", "hex": "#4479A1" }
+        ]
+      },
+      {
+        "title": "Development Environment",
+        "items": [
+          { "label": "XAMPP / LAMPP", "slug": "xampp", "hex": "#fb7a24" },
+          { "label": "VS Code", "slug": "vscode", "hex": "#007ACC" },
+          { "label": "Git/GitHub", "slug": "github", "hex": "#F05032" }
+        ]
+      }
+    ]
+  }
+]
