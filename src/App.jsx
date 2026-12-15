@@ -9,6 +9,7 @@ import Certifications from './pages/Certifications'
 import TechStack from './pages/TechStack'
 import Events from './pages/Events'
 import CaseStudy from './pages/CaseStudy'
+import PhotoBoxes from './pages/PhotoBoxes'
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <Route path="certifications" element={<Certifications />} />
         <Route path="tech-stack" element={<TechStack />} />
         <Route path="events" element={<Events />} />
+        <Route path="photo-boxes" element={<PhotoBoxes />} />
         <Route path="keepr" element={<CaseStudy />} />
         <Route path="work/:slug" element={<CaseStudy />} />
         <Route path="*" element={<CaseStudy />} />
