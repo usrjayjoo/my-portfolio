@@ -4,6 +4,8 @@
     "title": "Personal Portfolio",
     "role": "Personal project",
     "summary": "This website. I built it to introduce myself while looking for an IT support internship or OJT.",
+    "image": "/images/icons/myself.jpg",
+    "imageAlt": "Portrait of Jay Clliford Pogoy",
     "featured": true,
     "tech": ["react", "javascript", "tailwindcss"]
   },

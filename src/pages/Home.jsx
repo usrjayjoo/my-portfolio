@@ -1,6 +1,9 @@
+import { useEffect, useState } from 'react'
 import { ArrowRight, GithubIcon, LinkedinIcon, MailIcon } from '../components/Icons'
+import PixelTransition from '../components/PixelTransition'
 import ScrollFloat from '../components/ScrollFloat'
 import AnimatedContent from '../components/AnimatedContent'
+import { useTheme } from '../theme'
 import TechMarquee from '../components/TechMarquee'
 import ProjectCard from '../components/ProjectCard'
 import { TextLink } from '../components/PageHeader'
@@ -44,9 +47,60 @@ function SectionTitle({ children }) {
 }
 
 function ProfilePhoto() {
+  const { dark } = useTheme()
+  const [revealed, setRevealed] = useState(false)
+  const [hintVisible, setHintVisible] = useState(true)
+
+  useEffect(() => {
+    const timer = setInterval(() => setHintVisible((visible) => !visible), 2000)
+    return () => clearInterval(timer)
+  }, [])
+
   return (
-    <div className="photo-box shrink-0" role="img" aria-label="Empty 2 by 2 inch photo box">
-      <span className="photo-box__label">2 × 2 in</span>
+    <div className="relative shrink-0">
+    <PixelTransition
+      onActiveChange={setRevealed}
+      className="profile-pixel"
+      firstContent={
+        <img
+          src="/images/icons/ia.jpg"
+          alt="Jay Clliford Pogoy"
+          className="absolute h-[123%] w-[123%] max-w-none object-cover"
+          style={{ left: '-23%', top: '-7.7%' }}
+        />
+      }
+      secondContent={
+        <img
+          src="/images/icons/myself.jpg"
+          alt=""
+          className="absolute h-[150.6%] w-[150.6%] max-w-none object-cover"
+          style={{ left: '-25.3%', top: '-2.9%' }}
+        />
+      }
+      pixelColor={dark ? '#f8fafc' : '#18181b'}
+      mosaic={0}
+      gridSize={8}
+      pixelShape="square"
+      gap={0}
+      pattern="random"
+      pixelAnimation="pop"
+      randomness={0.3}
+      animationStepDuration={0.4}
+      fps={0}
+      trigger="click"
+      once={false}
+      aspectRatio="100%"
+      ariaLabel="Profile photo"
+    />
+      <span
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-x-2 bottom-3 z-10 text-center text-[10px] font-semibold tracking-wide text-white transition-opacity duration-300 sm:text-[11px] ${
+          hintVisible ? 'opacity-100' : 'opacity-0'
+        }`}
+        style={{ textShadow: '0 1px 2px rgba(0,0,0,0.85)' }}
+      >
+        {revealed ? 'Tap to hide' : 'Tap to reveal'}
+      </span>
     </div>
   )
 }
